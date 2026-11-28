@@ -8,3 +8,7 @@ def shout(text):
 
 def word_count(text):
     return len(text.split())
+
+
+def whisper(text):
+    return text.lower()
