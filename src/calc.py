@@ -7,3 +7,7 @@ def clamp(value, low, high):
     if value > high:
         return high
     return value
+
+
+def divide(a, b):
+    return a / b
