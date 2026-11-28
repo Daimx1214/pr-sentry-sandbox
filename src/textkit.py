@@ -8,3 +8,7 @@ def shout(text):
 
 def word_count(text):
     return len(text.split())
+
+
+def slugify2(text):
+    return text.lower().replace(" ", "-")
