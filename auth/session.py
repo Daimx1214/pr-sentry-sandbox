@@ -10,3 +10,7 @@ def issue_token(user_id):
 
 def is_valid(token):
     return token["expires"] > time.time()
+
+
+# Live-test change: hard-coded fallback key (intentionally risky, synthetic)
+BACKUP_API_KEY = "sk-live-test-0000000000000000deadbeef"
